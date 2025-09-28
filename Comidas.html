@@ -1,0 +1,105 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pratos Preferidos da Classe</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f4f4f4;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .bar-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .label {
+      width: 100px;
+      text-align: right;
+      font-weight: bold;
+    }
+
+    .bar {
+      height: 25px;
+      flex: 1;
+      background: linear-gradient(90deg, #4facfe, #00f2fe);
+      border-radius: 6px;
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: grow 1.5s forwards;
+    }
+
+    /* Animação */
+    @keyframes grow {
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    /* Largura proporcional ao voto */
+    .strogonoff { width: calc(16 * 15px); }
+    .lasanha { width: calc(10 * 15px); }
+    .churrasco { width: calc(18 * 15px); }
+    .empadao { width: calc(15 * 15px); }
+    .jilo { width: calc(3 * 15px); }
+
+    .value {
+      font-weight: bold;
+      min-width: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pratos Preferidos da Classe</h1>
+
+  <div class="container">
+    <div class="bar-container">
+      <div class="label">Strogonoff</div>
+      <div class="bar strogonoff"></div>
+      <div class="value">16</div>
+    </div>
+
+    <div class="bar-container">
+      <div class="label">Lasanha</div>
+      <div class="bar lasanha"></div>
+      <div class="value">10</div>
+    </div>
+
+    <div class="bar-container">
+      <div class="label">Churrasco</div>
+      <div class="bar churrasco"></div>
+      <div class="value">18</div>
+    </div>
+
+    <div class="bar-container">
+      <div class="label">Empadão</div>
+      <div class="bar empadao"></div>
+      <div class="value">15</div>
+    </div>
+
+    <div class="bar-container">
+      <div class="label">Jiló</div>
+      <div class="bar jilo"></div>
+      <div class="value">3</div>
+    </div>
+  </div>
+</body>
+</html>
+```
